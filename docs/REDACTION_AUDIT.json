@@ -1,0 +1,20 @@
+{
+  "main_archive_sha256_original": "f50ac0e050c568ed1cdc4f565a559c69bc71a9f7f4d8c77caccb9fe3f350653b",
+  "main_archive_sha256_public": "3ed26e8f1716ac950b42d4d4a0b2d413d062c60b51970f29f9a0174a7e60c113",
+  "redacted_log_count": 5,
+  "redacted_log_paths": [
+    "ext_results/S1_N500_mv/S1_N500_mv_rep22.log",
+    "ext_results/S1_N500_mv/S1_N500_mv_rep25.log",
+    "ext_results/S1_N500_mv/S1_N500_mv_rep37.log",
+    "ext_results/S3_N500_lap/S3_N500_lap_rep34.log",
+    "ext_results/S2_N200_mv/S2_N200_mv_rep44.log"
+  ],
+  "criterion_archive_sha256_original": "c7cb14edc3b193d57d58a5493084f4d71815c3deb408c0dfcd4f399a4ccc0a6e",
+  "criterion_archive_sha256_public": "117baae68c0e29c66f1811a28ae70bb40f049994cb2ffd299da755f3b8e0b5da",
+  "criterion_configs_redacted": [
+    "criterion_N500_R5/config.json",
+    "criterion_N500_R5/code/config.json"
+  ],
+  "criterion_completion_manifest_hash_updated": true,
+  "numeric_endpoint_records_modified": false
+}

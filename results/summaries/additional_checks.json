@@ -1,0 +1,23 @@
+{
+  "S3": {
+    "LAP_only": 26,
+    "Marg_v_only": 1,
+    "both": 3,
+    "neither": 18,
+    "common": 48
+  },
+  "PBC_two_stage_exp_half_logSD_increment_HR_CI_from_rounded_values": [
+    1.1849050594878898,
+    0.957601169589929,
+    1.466287829861518
+  ],
+  "max_absolute_score": 9.774076215052219e-09,
+  "independent_fit_abs_differences_rep1": {
+    "S1_N500_proxy": 2.2735181529065507e-08,
+    "S1_N500_latent": 5.513549677926832e-08,
+    "S2_N500_proxy": 1.1361889186434215e-08,
+    "S2_N500_latent": 1.9260895829653624e-09,
+    "S3_N500_proxy": 1.3440074886350573e-08,
+    "S3_N500_latent": 9.614363916110591e-09
+  }
+}

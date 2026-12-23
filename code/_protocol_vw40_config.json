@@ -1,0 +1,24 @@
+{
+  "protocol": "vw40-20261218",
+  "code_sha256": "f21c60fd8d863b8bf55f42d1d201bde2df93386eedb766728e04265636953a7c",
+  "thresholds": {
+    "point_gain_max": 0.05,
+    "interval_cond_max": 1000000000.0,
+    "alpha_stable_mark": 0.1,
+    "obj_tie": 0.01
+  },
+  "scenarios": {
+    "VW40": {
+      "aU": 0.1,
+      "asigD1": null,
+      "rho_vw": 0.4,
+      "N": 500,
+      "alpha_O": 0.5,
+      "alpha_sigD": [
+        0.3,
+        0.25,
+        0.35
+      ]
+    }
+  }
+}

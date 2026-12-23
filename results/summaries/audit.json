@@ -1,0 +1,17 @@
+{
+  "input_archive": "Simulation_Results_N500_R50.zip",
+  "main_records": 500,
+  "C1_records": 100,
+  "unique_endpoint_keys": 600,
+  "main_merged_sha256": "f9c0d70d123e61ef1b2263cbbc5f84210e4db03200f426a8a0ff901b7add0576",
+  "checks": {
+    "manifest_records": 500,
+    "dependency_hash_comparisons": 10000,
+    "per_rep_endpoint_matches": 500
+  },
+  "errors": [],
+  "point_valid": 588,
+  "interval_valid": 587,
+  "C1_metadata_limit": "No per-repetition N/data_meta fields or original execution manifests; N=500 supported by archived code/config and representative reconstruction.",
+  "old312_limit": "Frozen generator replays old-seed N=312 records; original historical raw patient data are not included for bytewise comparison."
+}

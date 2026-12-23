@@ -1,0 +1,62 @@
+{
+  "protocol": "v1-20261203",
+  "extension_protocol": "ext-20261219",
+  "code_sha256": "8bc4819a537030aeb976bf25a889b6b2911005fda19620235d1c30a7ab488203",
+  "sample_size": 500,
+  "planned_replicates": 50,
+  "thresholds": {
+    "point_gain_max": 0.05,
+    "interval_cond_max": 1000000000.0,
+    "alpha_stable_mark": 0.1,
+    "obj_tie": 0.01
+  },
+  "scenarios": {
+    "S1_N500": {
+      "base": "S1",
+      "N": 500,
+      "mode": "extend312+188",
+      "reps": 50,
+      "aU": 0.1,
+      "alpha_O": 0.5,
+      "asigD1": 0.3
+    },
+    "S2_N500": {
+      "base": "S2",
+      "N": 500,
+      "mode": "extend312+188",
+      "reps": 50,
+      "aU": 0.5,
+      "alpha_O": 0.5,
+      "asigD1": 0.3
+    },
+    "S3_N500": {
+      "base": "S3",
+      "N": 500,
+      "mode": "extend312+188",
+      "reps": 50,
+      "aU": 0.1,
+      "alpha_O": 0.5,
+      "asigD1": 0.0
+    },
+    "S2_N200": {
+      "base": "S2",
+      "N": 200,
+      "mode": "fresh",
+      "reps": 50,
+      "aU": 0.5,
+      "alpha_O": 0.5,
+      "asigD1": 0.3
+    },
+    "S2_N800": {
+      "base": "S2",
+      "N": 800,
+      "mode": "fresh",
+      "reps": 50,
+      "aU": 0.5,
+      "alpha_O": 0.5,
+      "asigD1": 0.3
+    }
+  },
+  "config_role": "active_extension_runs",
+  "purpose": "N=500 extension from 312+188 for S1/S2/S3 and fresh S2 N=200/800; R=50; V0 excluded."
+}

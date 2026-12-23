@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite the accompanying manuscript and this code repository."
+title: "Joint location-scale model with analytic marginalization: reproducibility code"
+type: software
+authors:
+  - family-names: Han
+    given-names: Tuyu
+  - family-names: Tang
+    given-names: Yunfei
+  - family-names: Sun
+    given-names: Wenyuan
+year: 2026
+preferred-citation:
+  type: generic
+  title: "Estimating the Association Between Residual Variability and Mortality Under Sparse Follow-up: Analytic Marginalization of Random Slopes"
+  authors:
+    - family-names: Han
+      given-names: Tuyu
+    - family-names: Tang
+      given-names: Yunfei
+    - family-names: Sun
+      given-names: Wenyuan
+  year: 2026
